@@ -6,6 +6,7 @@ permissions: {}
 jobs:
   join:
     name: PR Feedback
+    if: github.event.review.body != 'skip'
     runs-on: ubuntu-latest
     steps:
       - run: echo feedback

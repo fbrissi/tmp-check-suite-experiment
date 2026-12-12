@@ -1,0 +1,11 @@
+name: PR Feedback
+on:
+  pull_request_review:
+    types: [submitted]
+permissions: {}
+jobs:
+  join:
+    name: PR Feedback
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo feedback
